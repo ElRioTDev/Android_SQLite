@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">PapuGames</string>
+    <string name="title">Videojuegos</string>
+    <string name="header_name">Nombre</string>
+    <string name="header_genre">Género</string>
+    <string name="header_year">Año</string>
+    <string name="header_developer">Desarr.</string>
+    <string name="header_rating">Nota</string>
+    <string name="header_actions">Acciones</string>
+    <string name="btn_create">Añadir Nuevo Juego</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="dialog_create_title">Añadir Videojuego</string>
+    <string name="dialog_edit_title">Editar Videojuego</string>
+    <string name="hint_name">Nombre</string>
+    <string name="hint_genre">Género</string>
+    <string name="hint_year">Año</string>
+    <string name="hint_developer">Desarrollador</string>
+    <string name="hint_rating">Calificación (0-10)</string>
+    <string name="hint_icon">URL del Icono</string>
+    <string name="hint_cover">URL de la Portada</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="menu_exit">Salir</string>
+    <string name="menu_edit">Editar</string>
+    <string name="menu_delete">Borrar</string>
+</resources>
